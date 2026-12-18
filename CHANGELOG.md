@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Sync the December 2026 audited dataset with bd-geo-info 5.3.2.
+- Update gazetted union assignments, postcodes, and named places.
+
 ## 1.0.0
 
 - Port the complete bd-geo-info npm 5.3.1 data snapshot to PHP.

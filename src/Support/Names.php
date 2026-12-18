@@ -11,6 +11,8 @@ final class Names
 {
     private const ALIASES = [
         'barishal' => 'barisal',
+        'bhully' => 'bhulli',
+        'ভুল্লী' => 'ভূল্লী',
         'chittagong' => 'chattagram',
         'chattogram' => 'chattagram',
         'comilla' => 'cumilla',

@@ -1,6 +1,6 @@
 # BD Geo Info for PHP and Laravel
 
-Offline Bangladesh geography in Bangla and English. The package includes the full [bd-geo-info npm 5.3.1](https://www.npmjs.com/package/bd-geo-info/v/5.3.1) data snapshot, with administrative areas, postal offices, named places, address validation, and geospatial lookup.
+Offline Bangladesh geography in Bangla and English. The package includes the full [bd-geo-info npm 5.3.2](https://www.npmjs.com/package/bd-geo-info/v/5.3.2) data snapshot, with administrative areas, postal offices, named places, address validation, and geospatial lookup.
 
 ```sh
 composer require iamtashanto/bd-geo-info-laravel
@@ -85,7 +85,9 @@ Route::get('/locations/search', function (Request $request, GeoInfo $geo) {
 
 ## Data and attribution
 
-The packaged snapshot includes 8 divisions, 64 districts, 610 upazila records, 4,540 unions, 1,324 postal entries, and 47,813 named places. IDs come from the npm dataset. Postal office names are retained in their source language.
+See the [December 2026 data audit](https://github.com/iamtashanto/bd-geo-info/blob/main/audit/2026-12-18.md) for sources, corrections and known coverage gaps.
+
+The packaged snapshot includes 8 divisions, 64 districts, 610 subdistrict records, including 500 official upazilas, 4,568 unions, 1,355 postal entries, and 49,831 named places. IDs come from the npm dataset. Postal office names are retained in their source language.
 
 Place names and coordinates include [GeoNames](https://www.geonames.org/) data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) plus curated additions from bd-geo-info. Credit GeoNames when displaying places. Some Bangla place names were transliterated. The package code uses the MIT license.
 

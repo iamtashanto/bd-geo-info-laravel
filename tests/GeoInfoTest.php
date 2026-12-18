@@ -31,8 +31,8 @@ final class GeoInfoTest extends TestCase
         }
 
         self::assertCount(8, $divisions);
-        self::assertSame(['districts' => 64, 'upazilas' => 610, 'unions' => 4540], $count);
-        self::assertCount(1324, $geo->getPostCodes());
+        self::assertSame(['districts' => 64, 'upazilas' => 610, 'unions' => 4568], $count);
+        self::assertCount(1355, $geo->getPostCodes());
         self::assertContains(['value' => '3', 'label' => 'ঢাকা'], $geo->options($geo->getDivisions(), 'bn'));
         self::assertSame([], $geo->getDistricts('invalid'));
         self::assertSame([], $geo->getUpazilas('invalid'));
