@@ -87,7 +87,7 @@ Route::get('/locations/search', function (Request $request, GeoInfo $geo) {
 
 See the [December 2026 data audit](https://github.com/iamtashanto/bd-geo-info/blob/main/audit/2026-12-18.md) for sources, corrections and known coverage gaps.
 
-The packaged snapshot includes 8 divisions, 64 districts, 610 subdistrict records, including 500 official upazilas, 4,568 unions, 1,355 postal entries, and 49,831 named places. IDs come from the npm dataset. Postal office names are retained in their source language.
+The packaged snapshot includes 8 divisions, 64 districts, 610 subdistrict records, including 503 official upazilas, 4,568 unions, 1,355 postal entries, and 49,831 named places. IDs come from the npm dataset. Postal office names are retained in their source language.
 
 Place names and coordinates include [GeoNames](https://www.geonames.org/) data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) plus curated additions from bd-geo-info. Credit GeoNames when displaying places. Some Bangla place names were transliterated. The package code uses the MIT license.
 
