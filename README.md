@@ -18,6 +18,8 @@ $offices = $geo->getPostCodes(district: $dhaka['id'], postCode: '1205');
 $beaches = $geo->getPlaces(query: 'কুয়াকাটা', kind: 'BEACH');
 ```
 
+[Official packages and examples](https://bdgeoinfo.tashanto.com/packages) · [Data and downloads](https://bdgeoinfo.tashanto.com/data)
+
 ## Lookups and address utilities
 
 | Method | Behavior |
